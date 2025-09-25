@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChatBot</title>
+    <!-- <link rel="icon" type="image/png" href="./image/bot.png"> -->
+    <link rel="shortcut icon" href="./icons/bot.png" type="icons/x-icon/png/svg">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="chat-container">
+        <!-- <div class="user-chat-box">
+            <img src="./icons/talking.png" alt="#"  id="userImage" width="8%">
+            <div class="user-chat-area">
+
+            </div>
+        </div> -->
+        <div class="ai-chat-box">
+            <img src="./icons/bot.png" alt="#" id="aiImage" width="8%">
+            <div class="ai-chat-area">
+                Hello! How can I help you today?
+            </div>
+
+        </div>
+    </div>
+    <div class="prompt-area">
+        <input type="text" id="prompt" placeholder="Ask anything">
+        <button id="image"><img src="./icons/img.svg" alt="#">
+            <input type="file" name="file" accept="images/*" hidden>
+        </button>
+        <button id="submit"><img src="./icons/submit.svg" alt="#"></button>
+    </div>
+</body>
+<script type="module" src="./script.js"></script>
+
+</html>
+
+<!-- https://loading.io/ -->
