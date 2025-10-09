@@ -134,4 +134,3 @@ imageBtn.addEventListener('click',()=>{
     imageBtn.querySelector('input').click()
 })
 
-
